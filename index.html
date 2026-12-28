@@ -318,8 +318,9 @@ var grupoCampeche = L.featureGroup();
     chip(g, 20.047473871273066, -90.31551397630379, "ZONA 2 (35 Km)", "#d35400", "orange",  10, [70, 24]);
     chip(g, 20.17747387127307,  -90.20551397630379, "ZONA 3 (60 Km)", "#8e44ad", "purple",  10, [70, 24]);
     chip(g, 20.307473871273068, -90.09551397630379, "ZONA 4 (70 Km)", "#c0392b", "darkred", 10, [70, 24]);
-    chip(g, 20.437473871273068, -89.98551397630379, "ZONA 5 (90 Km)", "#16a085", "#16a085", 10, [85, 24]);
+    chip(g, 20.437473871273068, -89.98551397630379, "ZONA 5 (90 Km)", "#16a085", "#16a085", 10, [80, 24]);
 })(grupoCampeche);
+
 
 // =====================================================
 // 5) VALLADOLID
@@ -339,6 +340,11 @@ var grupoValladolid = L.featureGroup();
 
     L.circle(c, {color: "#8e44ad", fillColor: "#8e44ad", fillOpacity: 0.03, radius: 39000, weight: 2}).addTo(g);
     chip(g, 20.950288583032524, -88.49174045760248, "ZONA 3", "#8e44ad", "purple", 12, [150, 36]);
+
+    // NUEVO: Zona 4 (60 km - abarca Tizimín)
+    L.circle(c, {color: "#c0392b", fillColor: "#c0392b", fillOpacity: 0.02, radius: 60000, weight: 2})
+        .bindPopup("Zona 4 (60 km - Tizimín)").addTo(g);
+    chip(g, 21.140288583032524, -88.55174045760248, "ZONA 4 (60 Km)", "#c0392b", "darkred", 12, [150, 36]);
 })(grupoValladolid);
 
 // =====================================================
