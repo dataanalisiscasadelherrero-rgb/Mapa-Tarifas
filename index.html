@@ -200,14 +200,14 @@ var grupoCancun = L.featureGroup();
         .bindPopup("<b>Sucursal La Casa del Herrero Cancún</b>").addTo(g);
 
     L.circle(c, {color: "green", fillColor: "green", fillOpacity: 0.08, radius: 17000, weight: 2}).addTo(g);
-    chip(g, 21.08157579493345, -86.9061184109896, "ZONA 1", "green", "green", 11, [100, 30]);
+    chip(g, 21.08157579493345, -86.9061184109896, "ZONA 1 (30 Km)", "green", "green", 11, [100, 30]);
 
     // Semicírculos hacia el poniente (rumbo 0° -> -180°)
     L.polyline(arco(c, 25, 0, -180), {color: "#8e44ad", weight: 4, opacity: 0.85}).addTo(g);
-    chip(g, 21.181575794933448, -87.0461184109896, "ZONA 2", "#8e44ad", "purple", 11, [100, 30]);
+    chip(g, 21.181575794933448, -87.0461184109896, "ZONA 2 (40 Km)", "#8e44ad", "purple", 11, [100, 30]);
 
     L.polyline(arco(c, 38, 0, -180), {color: "#e67e22", weight: 4, opacity: 0.85}).addTo(g);
-    chip(g, 21.181575794933448, -87.16611841098961, "ZONA 3", "#e67e22", "orange", 11, [100, 30]);
+    chip(g, 21.181575794933448, -87.16611841098961, "ZONA 3 (50 Km)", "#e67e22", "orange", 11, [100, 30]);
 })(grupoCancun);
 
 // =====================================================
@@ -333,13 +333,13 @@ var grupoValladolid = L.featureGroup();
         .bindPopup("<b>Sucursal Valladolid</b>").addTo(g);
 
     L.circle(c, {color: "green", fillColor: "green", fillOpacity: 0.08, radius: 17000, weight: 2}).addTo(g);
-    chip(g, 20.640288583032522, -88.28174045760247, "ZONA 1", "green", "green", 12, [150, 36]);
+    chip(g, 20.640288583032522, -88.28174045760247, "ZONA 1 (10 Km)", "green", "green", 12, [150, 36]);
 
     L.circle(c, {color: "#d35400", fillColor: "#d35400", fillOpacity: 0.05, radius: 28000, weight: 2}).addTo(g);
-    chip(g, 20.82028858303252, -88.40174045760247, "ZONA 2", "#d35400", "orange", 12, [150, 36]);
+    chip(g, 20.82028858303252, -88.40174045760247, "ZONA 2 (30 Km)", "#d35400", "orange", 12, [150, 36]);
 
     L.circle(c, {color: "#8e44ad", fillColor: "#8e44ad", fillOpacity: 0.03, radius: 39000, weight: 2}).addTo(g);
-    chip(g, 20.950288583032524, -88.49174045760248, "ZONA 3", "#8e44ad", "purple", 12, [150, 36]);
+    chip(g, 20.950288583032524, -88.49174045760248, "ZONA 3 (40 Km)", "#8e44ad", "purple", 12, [150, 36]);
 
     // NUEVO: Zona 4 (60 km - abarca Tizimín)
     L.circle(c, {color: "#c0392b", fillColor: "#c0392b", fillOpacity: 0.02, radius: 60000, weight: 2})
