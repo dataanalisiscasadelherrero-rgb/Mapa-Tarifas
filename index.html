@@ -102,7 +102,7 @@
             <tr><td style="padding: 5px 10px; border: 1px solid #ddd;">Zona 2 (30km)</td><td style="padding: 5px 10px; border: 1px solid #ddd; text-align: center; font-weight: bold; color: #d35400;">$420</td><td style="padding: 5px 10px; border: 1px solid #ddd;">Nilchí, Checoy, Pocyaxum, Choulul</td></tr>
             <tr style="background-color: #f8fafc;"><td style="padding: 5px 10px; border: 1px solid #ddd;">Zona 3</td><td style="padding: 5px 10px; border: 1px solid #ddd; text-align: center; font-weight: bold; color: #8e44ad;">$700</td><td style="padding: 5px 10px; border: 1px solid #ddd;">-</td></tr>
             <tr><td style="padding: 5px 10px; border: 1px solid #ddd;">Zona 4</td><td style="padding: 5px 10px; border: 1px solid #ddd; text-align: center; font-weight: bold; color: #c0392b;">$900</td><td style="padding: 5px 10px; border: 1px solid #ddd;">-</td></tr>
-            <tr style="background-color: #f8fafc;"><td style="padding: 5px 10px; border: 1px solid #ddd;">Zona 5</td><td style="padding: 5px 10px; border: 1px solid #ddd; text-align: center; font-weight: bold; color: #16a085;">$1100</td><td style="padding: 5px 10px; border: 1px solid #ddd;">Calkiní</td></tr>
+            <tr style="background-color: #f8fafc;"><td style="padding: 5px 10px; border: 1px solid #ddd;">Zona 5</td><td style="padding: 5px 10px; border: 1px solid #ddd; text-align: center; font-weight: bold; color: #16a085;">$1100</td><td style="padding: 5px 10px; border: 1px solid #ddd;"></td></tr>
         </tbody>
     </table>
     <div style="background-color: #fef08a; color: #713f12; text-align: center; font-weight: bold; font-size: 9pt; padding: 5px; border-top: 1px solid #ddd;">TODOS LOS PRECIOS SON + IVA</div>
@@ -316,7 +316,7 @@ var grupoCampeche = L.featureGroup();
     L.polyline(arco(c, 45, -10, 220), {color: "#8e44ad", weight: 4, opacity: 0.85}).addTo(g);
     L.polyline(arco(c, 60, -10, 220), {color: "#c0392b", weight: 4, opacity: 0.85}).addTo(g);
     L.polyline(arco(c, 80, -10, 220), {color: "#16a085", weight: 4, opacity: 0.85})
-        .bindPopup("Cobertura 90 km (Calkiní)").addTo(g);
+        .bindPopup("Cobertura 90 km").addTo(g);
 
     chip(g, 19.847473871273067, -90.41551397630379, "ZONA 1 (15 Km)", "green",   "green",   10, [70, 24]);
     chip(g, 20.047473871273066, -90.31551397630379, "ZONA 2 (35 Km)", "#d35400", "orange",  10, [70, 24]);
